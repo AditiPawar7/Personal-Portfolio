@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aditi Pawar | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header>
+    <div class="logo">Aditi Pawar</div><div class="home-image">
+      <img src="images/img4.jpg" alt="">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="home">
+    <h1>Hi, I'm <span>Aditi Pawar</span></h1>
+    <p>Web Developer | Designer | Tech Enthusiast</p>
+    <button onclick="scrollToSection('contact')">Hire Me</button>
+  </div>   
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <div class="about-content">
+      <img src="img4.jpg" alt="Profile">
+      <div>
+        <p>Hi! I'm Aditi Pawar, a passionate front-end developer who loves building creative, user-friendly websites. I enjoy working with HTML, CSS, and JavaScript to turn ideas into reality.</p>
+        <h3>Skills:</h3>
+        <ul>
+          <li>HTML5 / CSS3 / JavaScript</li>
+          <li>Java Language</li>
+          <li>Responsive Web Design</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2>My Projects</h2>
+    <div class="project-container">
+      <div class="project-card">
+        <img src="project.png" alt="Project 1">
+        <h3>Portfolio Website</h3>
+        <p>A responsive personal portfolio showcasing my skills, projects, and contact form.</p>
+        <a href="https://github.com/aditi/portfolio" target="_blank">View on GitHub</a>
+      </div>
+
+      <div class="project-card">
+        <img src="Project.1.png" alt="Project 2">
+        <h3>To-Do webpage</h3> 
+        <p>A simple task management webpage with add, delete, and mark-complete functionality.</p>
+        <a href="https://github.com/AditiPawar7/Project1-Music-Webpage" target="_blank">View on GitHub</a>
+      </div>
+  
+      
+      <div class="project-card">
+        <img src="Project2.png" alt="Project 3">
+        <h3>To-Do webpage</h3>
+        <p>A simple task management webpage with add, delete, and mark-complete functionality.</p>
+        <a href="https://github.com/AditiPawar7/Project-2-Clock-Webpage" target="_blank">View on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm" onsubmit="return validateForm()">
+      <input type="text" id="name" placeholder="Your Name">
+      <input type="email" id="email" placeholder="Your Email">
+      <textarea id="message" placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+      <p id="formError" class="error"></p>
+    </form>
+  </section>
+
+  <!-- Scroll to Top Button -->
+  <button id="scrollTopBtn" onclick="scrollToTop()">⬆</button>
+
+  <!-- Footer -->
+  <footer>
+    <div class="social-icons">
+      <a href="https://www.linkedin.com/in/aditi-pawar-a100b731a/" target="_blank">LinkedIn</a> |
+      <a href="https://github.com/AditiPawar7" target="_blank">GitHub</a>
+    </div>
+    <p>© 2025 Aditi Pawar | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
